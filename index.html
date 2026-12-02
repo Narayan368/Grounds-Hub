@@ -1,0 +1,1645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grounds Hub — Play. Explore. Grow | Patan, Lalitpur</title>
+  <meta name="description" content="Grounds Hub in Bhai Bahal, Pimbahal Rd, Lalitpur (Heart of Patan). Outdoor kids play zone starting at Rs. 199 & parent-friendly dedicated coworking space alongside The Alma Cafe." />
+
+  <!-- Google Fonts: Fredoka (organic display), Caveat (handwritten signage), Nunito (readable UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN & Custom Grounds Hub Theme -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#23421D',       /* Deep Forest Olive */
+            secondary: '#4E6242',     /* Moss Sage */
+            'sage-soft': '#BCC6B2',   /* Light Sage Leaf */
+            'leaf-fresh': '#5C9B44',  /* Meadow Leaf */
+            'bg-cream': '#F4EFE2',    /* Warm Oat Cream */
+            surface: '#FAF8F2',       /* Soft Alabaster */
+            'accent-gold': '#F7C443', /* Marigold Mustard */
+            'accent-rust': '#B2542D', /* Earth Rust */
+            'text-dark': '#1F241D'    /* Charcoal Bark */
+          },
+          fontFamily: {
+            display: ['Fredoka', 'Nunito', 'sans-serif'],
+            hand: ['Caveat', 'cursive'],
+            sans: ['Nunito', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-bg-cream text-text-dark antialiased pb-20 md:pb-0">
+
+  <!-- ======================================================================
+       STICKY TOP NAVIGATION BAR
+       ====================================================================== -->
+  <header class="sticky top-0 z-50 bg-surface/95 backdrop-blur-md border-b border-sage-soft/70 shadow-sm">
+    <div class="max-w-[1380px] mx-auto px-3 sm:px-5 xl:px-6">
+      <div class="flex items-center justify-between h-16 md:h-[72px] gap-2">
+
+        <!-- Left: Logo + Animated Leaf Accent -->
+        <a href="#home" data-tab-target="home" class="flex items-center gap-2 group shrink-0">
+          <div class="relative w-10 h-10 md:w-11 md:h-11 rounded-2xl bg-bg-cream border border-sage-soft p-1 shadow-sm overflow-hidden flex items-center justify-center">
+            <img src="Images/logo.webp" alt="Grounds Hub Logo" class="w-full h-full object-contain" />
+          </div>
+          <div class="leading-tight">
+            <div class="flex items-center gap-1">
+              <span class="font-display text-base sm:text-lg font-bold text-primary tracking-tight whitespace-nowrap">Grounds <span class="text-secondary text-xs sm:text-sm font-semibold">HUB</span></span>
+              <!-- Animated Leaf SVG -->
+              <svg class="w-4 h-4 text-leaf-fresh anim-leaf-sway shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 0 0 8 20C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z"/>
+              </svg>
+            </div>
+            <p class="text-[10px] sm:text-[11px] font-semibold text-secondary tracking-wide whitespace-nowrap">Play. Explore. Grow</p>
+          </div>
+        </a>
+
+        <!-- Center: Full Desktop Tab Links (1280px+ with ample spacing) -->
+        <nav class="hidden xl:flex items-center gap-0.5 bg-bg-cream/90 border border-sage-soft/60 rounded-full px-1.5 py-1 shrink-0" aria-label="Primary Navigation">
+          <button type="button" data-tab-target="home" class="nav-tab-btn active flex items-center gap-1 px-2 2xl:px-2.5 py-1.5 rounded-full text-xs 2xl:text-[13px] font-bold whitespace-nowrap">
+            <svg class="w-3.5 h-3.5 anim-sun-spin shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span>Home</span>
+          </button>
+
+          <button type="button" data-tab-target="about" class="nav-tab-btn flex items-center gap-1 px-2 2xl:px-2.5 py-1.5 rounded-full text-xs 2xl:text-[13px] font-bold whitespace-nowrap">
+            <svg class="w-3.5 h-3.5 anim-heartbeat-soft shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+            </svg>
+            <span>About</span>
+          </button>
+
+          <button type="button" data-tab-target="kids-play" class="nav-tab-btn flex items-center gap-1 px-2 2xl:px-2.5 py-1.5 rounded-full text-xs 2xl:text-[13px] font-bold whitespace-nowrap">
+            <svg class="w-3.5 h-3.5 anim-swing shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16"/><path d="M8 4v9"/><path d="M16 4v9"/><rect x="6" y="13" width="12" height="3" rx="1"/><path d="M12 16v4"/>
+            </svg>
+            <span>Kids Play</span>
+          </button>
+
+          <button type="button" data-tab-target="workspace" class="nav-tab-btn flex items-center gap-1 px-2 2xl:px-2.5 py-1.5 rounded-full text-xs 2xl:text-[13px] font-bold whitespace-nowrap">
+            <svg class="w-3.5 h-3.5 anim-chair-swivel shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/><path d="M8 16v4m8-4v4"/>
+            </svg>
+            <span>Workspace</span>
+          </button>
+
+          <button type="button" data-tab-target="gallery" class="nav-tab-btn flex items-center gap-1 px-2 2xl:px-2.5 py-1.5 rounded-full text-xs 2xl:text-[13px] font-bold whitespace-nowrap">
+            <svg class="w-3.5 h-3.5 anim-shutter shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3"/>
+            </svg>
+            <span>Gallery</span>
+          </button>
+
+          <button type="button" data-tab-target="videos" class="nav-tab-btn flex items-center gap-1 px-2 2xl:px-2.5 py-1.5 rounded-full text-xs 2xl:text-[13px] font-bold whitespace-nowrap">
+            <svg class="w-3.5 h-3.5 anim-reel shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M12 3v4m0 10v4M3 12h4m10 0h4"/>
+            </svg>
+            <span>Videos</span>
+          </button>
+
+          <button type="button" data-tab-target="book-now" class="nav-tab-btn flex items-center gap-1 px-2 2xl:px-2.5 py-1.5 rounded-full text-xs 2xl:text-[13px] font-bold whitespace-nowrap">
+            <svg class="w-3.5 h-3.5 anim-cal-bounce shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/>
+            </svg>
+            <span>Book Now</span>
+          </button>
+
+          <button type="button" data-tab-target="contact" class="nav-tab-btn flex items-center gap-1 px-2 2xl:px-2.5 py-1.5 rounded-full text-xs 2xl:text-[13px] font-bold whitespace-nowrap">
+            <svg class="w-3.5 h-3.5 anim-pin-bob shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Contact</span>
+          </button>
+        </nav>
+
+        <!-- Right: Social & Contact Icons + Birds Sound + Responsive Drawer Button -->
+        <div class="flex items-center gap-1.5 shrink-0">
+          <!-- Fresh Birds & Play Soundscape Toggle -->
+          <button type="button" data-nature-sound-toggle title="Toggle Fresh Birds & Kids Play Sound" aria-label="Toggle Fresh Birds and Kids Play Sound"
+                  class="nature-sound-btn inline-flex items-center gap-1 px-2.5 py-2 rounded-full bg-bg-cream border border-sage-soft text-primary hover:bg-sage-soft/40 text-xs font-extrabold transition shrink-0">
+            <svg class="w-4 h-4 text-leaf-fresh anim-leaf-sway shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/><path d="M7 18a6 6 0 0 0 3.84-10.61"/>
+            </svg>
+            <span class="hidden sm:inline xl:hidden 2xl:inline nature-sound-label whitespace-nowrap">Birds Sound</span>
+          </button>
+
+          <!-- Instagram Icon -->
+          <a href="https://www.instagram.com/grounds_hub_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @grounds_hub_" title="Instagram @grounds_hub_"
+             class="hidden sm:inline-flex items-center justify-center w-8 h-8 md:w-9 md:h-9 rounded-full bg-bg-cream border border-sage-soft text-accent-rust hover:bg-accent-rust hover:text-surface transition hover:scale-105 shrink-0">
+            <svg class="w-4 h-4 anim-shutter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+          </a>
+
+          <!-- Facebook Icon -->
+          <a href="https://www.facebook.com/profile.php?id=61567427603948" target="_blank" rel="noopener noreferrer" aria-label="Facebook Grounds HUB" title="Facebook Grounds HUB"
+             class="hidden sm:inline-flex items-center justify-center w-8 h-8 md:w-9 md:h-9 rounded-full bg-bg-cream border border-sage-soft text-primary hover:bg-primary hover:text-surface transition hover:scale-105 shrink-0">
+            <svg class="w-4 h-4 anim-heartbeat-soft" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+            </svg>
+          </a>
+
+          <!-- WhatsApp Icon -->
+          <a href="https://wa.me/9779718114114?text=Namaste%20Grounds%20Hub!%20I%20would%20like%20to%20inquire%20about%20a%20visit." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp 9718114114" title="WhatsApp 9718114114"
+             class="inline-flex items-center justify-center w-8 h-8 md:w-9 md:h-9 rounded-full bg-leaf-fresh text-surface hover:bg-primary shadow-sm transition hover:scale-105 shrink-0">
+            <svg class="w-4 h-4 anim-hop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m5.81 14.08c-.24.68-1.41 1.3-1.95 1.38-.52.08-1.18.11-1.91-.12-.45-.14-1.03-.34-1.77-.66-3.1-1.34-5.12-4.46-5.28-4.67-.15-.21-1.26-1.68-1.26-3.2 0-1.52.8-2.27 1.08-2.58.28-.31.62-.39.83-.39h.6c.19 0 .45-.07.7.53.26.62.88 2.14.96 2.3.08.15.13.34.03.55-.1.2-.15.34-.31.52-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.53.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.21-.31.41-.26.69-.15.28.1 1.8.85 2.11 1.01.31.15.52.23.6.36.07.13.07.75-.17 1.43Z"/>
+            </svg>
+          </a>
+
+          <!-- Contact Number Click-to-Call CTA -->
+          <a href="tel:+9779718114114" title="Call Grounds Hub 9718114114"
+             class="hidden md:inline-flex items-center gap-1.5 bg-primary hover:bg-leaf-fresh text-surface font-bold text-xs px-3 py-2 rounded-full shadow-md transition-all hover:scale-105 whitespace-nowrap shrink-0">
+            <svg class="w-3.5 h-3.5 text-accent-gold anim-hop shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>9718114114</span>
+          </a>
+
+          <button id="mobileMenuBtn" type="button" aria-label="Open Navigation Menu"
+                  class="xl:hidden inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-xl bg-bg-cream border border-sage-soft text-primary hover:bg-sage-soft/40 transition shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Touch-friendly Tab Strip for Mobile, Tablet & Compact Laptops (< 1280px) -->
+      <div class="xl:hidden flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-2.5 pt-0.5">
+        <button type="button" data-tab-target="home" class="nav-tab-btn active shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold whitespace-nowrap">
+          <svg class="w-3.5 h-3.5 anim-sun-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2"/></svg>
+          <span>Home</span>
+        </button>
+        <button type="button" data-tab-target="about" class="nav-tab-btn shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold whitespace-nowrap">
+          <svg class="w-3.5 h-3.5 anim-leaf-sway" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/></svg>
+          <span>About</span>
+        </button>
+        <button type="button" data-tab-target="kids-play" class="nav-tab-btn shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold whitespace-nowrap">
+          <svg class="w-3.5 h-3.5 anim-swing" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16M8 4v9M16 4v9"/><rect x="6" y="13" width="12" height="3" rx="1"/></svg>
+          <span>Kids Play</span>
+        </button>
+        <button type="button" data-tab-target="workspace" class="nav-tab-btn shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold whitespace-nowrap">
+          <svg class="w-3.5 h-3.5 anim-chair-swivel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+          <span>Workspace</span>
+        </button>
+        <button type="button" data-tab-target="gallery" class="nav-tab-btn shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold whitespace-nowrap">
+          <svg class="w-3.5 h-3.5 anim-shutter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3"/></svg>
+          <span>Gallery</span>
+        </button>
+        <button type="button" data-tab-target="videos" class="nav-tab-btn shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold whitespace-nowrap">
+          <svg class="w-3.5 h-3.5 anim-reel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/></svg>
+          <span>Videos</span>
+        </button>
+        <button type="button" data-tab-target="book-now" class="nav-tab-btn shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold whitespace-nowrap">
+          <svg class="w-3.5 h-3.5 anim-cal-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="m9 16 2 2 4-4"/></svg>
+          <span>Book Now</span>
+        </button>
+        <button type="button" data-tab-target="contact" class="nav-tab-btn shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold whitespace-nowrap">
+          <svg class="w-3.5 h-3.5 anim-pin-bob" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Contact</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Collapsible Mobile Drawer Menu -->
+  <div id="mobileDrawer" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+    <div id="mobileDrawerBackdrop" class="absolute inset-0 bg-primary/50 backdrop-blur-xs"></div>
+    <aside class="relative ml-auto w-80 max-w-[85vw] h-full bg-surface border-l border-sage-soft shadow-2xl p-6 flex flex-col justify-between overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-sage-soft/60">
+          <div class="flex items-center gap-2">
+            <img src="Images/logo.webp" alt="Grounds Hub" class="w-10 h-10 object-contain rounded-xl bg-bg-cream p-1" />
+            <div>
+              <p class="font-display font-bold text-primary text-lg">Grounds HUB</p>
+              <p class="text-xs text-secondary font-semibold">Bhai Bahal, Patan</p>
+            </div>
+          </div>
+          <button id="closeDrawerBtn" type="button" aria-label="Close Menu" class="w-9 h-9 rounded-full bg-bg-cream flex items-center justify-center text-primary hover:bg-sage-soft/50">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <div class="mt-5 space-y-1.5">
+          <button type="button" data-tab-target="home" class="drawer-tab-link w-full flex items-center gap-3 px-4 py-3 rounded-xl font-bold text-left hover:bg-sage-soft/30 text-text-dark">
+            <span class="w-8 h-8 rounded-lg bg-bg-cream flex items-center justify-center text-leaf-fresh"><svg class="w-4 h-4 anim-sun-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2"/></svg></span>
+            Home & Video Showcase
+          </button>
+          <button type="button" data-tab-target="about" class="drawer-tab-link w-full flex items-center gap-3 px-4 py-3 rounded-xl font-bold text-left hover:bg-sage-soft/30 text-text-dark">
+            <span class="w-8 h-8 rounded-lg bg-bg-cream flex items-center justify-center text-secondary"><svg class="w-4 h-4 anim-leaf-sway" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/></svg></span>
+            About & Alma Cafe
+          </button>
+          <button type="button" data-tab-target="kids-play" class="drawer-tab-link w-full flex items-center gap-3 px-4 py-3 rounded-xl font-bold text-left hover:bg-sage-soft/30 text-text-dark">
+            <span class="w-8 h-8 rounded-lg bg-bg-cream flex items-center justify-center text-accent-rust"><svg class="w-4 h-4 anim-swing" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16M8 4v9M16 4v9"/><rect x="6" y="13" width="12" height="3" rx="1"/></svg></span>
+            Kids Play Packages (Rs. 199+)
+          </button>
+          <button type="button" data-tab-target="workspace" class="drawer-tab-link w-full flex items-center gap-3 px-4 py-3 rounded-xl font-bold text-left hover:bg-sage-soft/30 text-text-dark">
+            <span class="w-8 h-8 rounded-lg bg-bg-cream flex items-center justify-center text-primary"><svg class="w-4 h-4 anim-chair-swivel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg></span>
+            Dedicated Workspace
+          </button>
+          <button type="button" data-tab-target="gallery" class="drawer-tab-link w-full flex items-center gap-3 px-4 py-3 rounded-xl font-bold text-left hover:bg-sage-soft/30 text-text-dark">
+            <span class="w-8 h-8 rounded-lg bg-bg-cream flex items-center justify-center text-leaf-fresh"><svg class="w-4 h-4 anim-shutter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3"/></svg></span>
+            Photo Gallery
+          </button>
+          <button type="button" data-tab-target="videos" class="drawer-tab-link w-full flex items-center gap-3 px-4 py-3 rounded-xl font-bold text-left hover:bg-sage-soft/30 text-text-dark">
+            <span class="w-8 h-8 rounded-lg bg-bg-cream flex items-center justify-center text-secondary"><svg class="w-4 h-4 anim-reel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/></svg></span>
+            Video Tour & Reels
+          </button>
+          <button type="button" data-tab-target="book-now" class="drawer-tab-link w-full flex items-center gap-3 px-4 py-3 rounded-xl font-bold text-left hover:bg-sage-soft/30 text-text-dark">
+            <span class="w-8 h-8 rounded-lg bg-bg-cream flex items-center justify-center text-accent-rust"><svg class="w-4 h-4 anim-cal-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="m9 16 2 2 4-4"/></svg></span>
+            Book Now
+          </button>
+          <button type="button" data-tab-target="contact" class="drawer-tab-link w-full flex items-center gap-3 px-4 py-3 rounded-xl font-bold text-left hover:bg-sage-soft/30 text-text-dark">
+            <span class="w-8 h-8 rounded-lg bg-bg-cream flex items-center justify-center text-primary"><svg class="w-4 h-4 anim-pin-bob" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            Contact & Map
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-5 border-t border-sage-soft/60 space-y-2.5 text-sm">
+        <p class="text-xs font-bold uppercase tracking-wider text-secondary">Quick Reach &amp; Socials</p>
+        <a href="tel:+9779718114114" class="flex items-center justify-center gap-2 w-full py-2.5 rounded-xl bg-primary text-surface font-bold">
+          <svg class="w-4 h-4 text-accent-gold anim-hop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call 9718114114
+        </a>
+        <a href="https://wa.me/9779718114114" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 w-full py-2.5 rounded-xl bg-leaf-fresh text-surface font-bold">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m5.81 14.08c-.24.68-1.41 1.3-1.95 1.38-.52.08-1.18.11-1.91-.12-.45-.14-1.03-.34-1.77-.66-3.1-1.34-5.12-4.46-5.28-4.67-.15-.21-1.26-1.68-1.26-3.2 0-1.52.8-2.27 1.08-2.58.28-.31.62-.39.83-.39h.6c.19 0 .45-.07.7.53.26.62.88 2.14.96 2.3.08.15.13.34.03.55-.1.2-.15.34-.31.52-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.53.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.21-.31.41-.26.69-.15.28.1 1.8.85 2.11 1.01.31.15.52.23.6.36.07.13.07.75-.17 1.43Z"/></svg>
+          WhatsApp Message
+        </a>
+        <div class="grid grid-cols-2 gap-2">
+          <a href="https://www.instagram.com/grounds_hub_/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 py-2 rounded-xl bg-bg-cream border border-sage-soft text-accent-rust font-bold text-xs">
+            <svg class="w-4 h-4 anim-shutter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            Instagram
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61567427603948" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 py-2 rounded-xl bg-bg-cream border border-sage-soft text-primary font-bold text-xs">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            Facebook
+          </a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ======================================================================
+       MAIN SINGLE-PAGE MULTI-TAB APPLICATION
+       ====================================================================== -->
+  <main id="appMain">
+
+    <!-- ====================================================================
+         TAB 1: HOME (Full-Width Hero Video Showcase Directly Under Navbar)
+         ==================================================================== -->
+    <section id="tab-home" class="tab-panel active" role="tabpanel" aria-label="Home">
+
+      <!-- Full-Width Cinematic Hero Video Showcase Directly Beneath Navbar -->
+      <div class="relative w-full min-h-[540px] sm:min-h-[72vh] lg:min-h-[82vh] bg-primary overflow-hidden flex items-end">
+        <video id="heroVideo" class="absolute inset-0 w-full h-full object-cover" autoplay muted loop playsinline poster="Gallery/main_ground.jpg">
+          <source src="main_video.mp4" type="video/mp4" />
+        </video>
+
+        <!-- Natural Warm Forest Gradient Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/45 to-primary/25"></div>
+
+        <!-- Subtle Organic Garden Firefly Particles -->
+        <span class="firefly top-16 left-[14%]" style="animation-delay:0s;"></span>
+        <span class="firefly top-28 right-[20%]" style="animation-delay:1.8s;"></span>
+        <span class="firefly bottom-36 left-[35%]" style="animation-delay:3.2s;"></span>
+        <span class="firefly bottom-44 right-[14%]" style="animation-delay:4.5s;"></span>
+
+        <!-- Hero Content Overlay -->
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-10 md:py-14">
+          <div class="grid lg:grid-cols-12 gap-6 lg:gap-8 items-end">
+
+            <!-- Left Headline & CTAs -->
+            <div class="lg:col-span-8 space-y-4 sm:space-y-5">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 bg-surface/95 text-primary text-xs sm:text-sm font-extrabold px-3 py-1.5 rounded-full shadow">
+                  <svg class="w-4 h-4 text-leaf-fresh anim-leaf-sway shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 0 0 8 20C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z"/></svg>
+                  Bhai Bahal, Pimbahal Rd • Heart of Patan
+                </span>
+                <span class="inline-flex items-center gap-1.5 bg-accent-gold text-text-dark text-xs sm:text-sm font-extrabold px-3 py-1.5 rounded-full shadow">
+                  <svg class="w-4 h-4 anim-sparkle shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8Z"/></svg>
+                  Soft Opening &amp; Open House • Since 19th Nov
+                </span>
+              </div>
+
+              <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-bold text-surface leading-tight drop-shadow">
+                Connect with Nature.<br />
+                <span class="text-accent-gold font-hand text-4xl sm:text-6xl lg:text-7xl font-bold tracking-wide">Play. Explore. Grow.</span>
+              </h1>
+
+              <p class="max-w-2xl text-bg-cream/95 text-sm sm:text-lg font-medium leading-relaxed">
+                “Come to the Grounds to connect with nature and yourself.” A sunlit outdoor kids play sanctuary &amp; parent-friendly dedicated coworking space nestled inside a traditional Newari courtyard alongside <strong class="text-accent-gold">The Alma Cafe</strong>.
+              </p>
+
+              <!-- Primary Action Buttons -->
+              <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1">
+                <button type="button" data-tab-target="book-now" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-accent-gold hover:bg-yellow-300 text-text-dark font-extrabold text-sm sm:text-base px-5 sm:px-6 py-3 sm:py-3.5 rounded-full shadow-lg transition transform hover:-translate-y-0.5">
+                  <svg class="w-5 h-5 anim-cal-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="m9 16 2 2 4-4"/></svg>
+                  <span>Book Play or Workspace</span>
+                </button>
+
+                <button type="button" data-tab-target="kids-play" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 bg-surface/95 hover:bg-bg-cream text-primary font-extrabold text-xs sm:text-base px-4 sm:px-5 py-3 sm:py-3.5 rounded-full shadow-lg transition">
+                  <svg class="w-4 h-4 sm:w-5 sm:h-5 text-accent-rust anim-hop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4"/></svg>
+                  <span>Play @ Rs. 199</span>
+                </button>
+
+                <button type="button" data-tab-target="workspace" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 bg-secondary/90 hover:bg-leaf-fresh text-surface border border-sage-soft/50 font-bold text-xs sm:text-base px-4 sm:px-5 py-3 sm:py-3.5 rounded-full shadow-lg transition">
+                  <svg class="w-4 h-4 sm:w-5 sm:h-5 anim-chair-swivel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+                  <span>Workspace</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right: Custom Video Playback Controls, Fresh Birds Sound & Quick Connect -->
+            <div class="lg:col-span-4 flex flex-col items-start lg:items-end gap-3">
+              <div class="w-full max-w-sm bg-surface/95 backdrop-blur-md rounded-2xl p-4 border border-sage-soft shadow-xl text-text-dark space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-leaf-fresh animate-pulse"></span>
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-secondary">Main Grounds Film</span>
+                  </div>
+                  <span id="heroChapterLabel" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sage-soft/50 text-primary">Grounds Hub</span>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                  <button id="heroPlayPauseBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-primary text-surface text-xs font-bold hover:bg-secondary transition">
+                    <svg id="heroPlayIcon" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    <svg id="heroPauseIcon" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                    <span id="heroPlayLabel">Pause</span>
+                  </button>
+
+                  <button id="heroMuteBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-bg-cream border border-sage-soft text-primary text-xs font-bold hover:bg-sage-soft/40 transition">
+                    <svg id="heroMutedIcon" class="w-4 h-4 text-accent-rust" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6m0-6 6 6"/></svg>
+                    <svg id="heroSoundIcon" class="w-4 h-4 text-leaf-fresh hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                    <span id="heroMuteLabel">Video Sound</span>
+                  </button>
+
+                  <button type="button" data-nature-sound-toggle class="nature-sound-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-leaf-fresh/15 border border-leaf-fresh/40 text-primary text-xs font-extrabold hover:bg-leaf-fresh hover:text-surface transition">
+                    <svg class="w-4 h-4 text-leaf-fresh anim-leaf-sway" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/></svg>
+                    <span class="nature-sound-label">Birds &amp; Play Sound</span>
+                  </button>
+                </div>
+
+                <!-- Quick Contact & Social Icons Strip -->
+                <div class="pt-2.5 border-t border-sage-soft/60 flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-1.5">
+                    <a href="tel:+9779718114114" title="Call 9718114114" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-bg-cream text-primary text-[11px] font-extrabold hover:bg-sage-soft/40 transition">
+                      <svg class="w-3.5 h-3.5 text-accent-rust anim-hop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                      9718114114
+                    </a>
+                    <a href="https://wa.me/9779718114114" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp" class="w-7 h-7 rounded-lg bg-leaf-fresh text-surface flex items-center justify-center hover:bg-primary transition">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m5.81 14.08c-.24.68-1.41 1.3-1.95 1.38-.52.08-1.18.11-1.91-.12-.45-.14-1.03-.34-1.77-.66-3.1-1.34-5.12-4.46-5.28-4.67-.15-.21-1.26-1.68-1.26-3.2 0-1.52.8-2.27 1.08-2.58.28-.31.62-.39.83-.39h.6c.19 0 .45-.07.7.53.26.62.88 2.14.96 2.3.08.15.13.34.03.55-.1.2-.15.34-.31.52-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.53.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.21-.31.41-.26.69-.15.28.1 1.8.85 2.11 1.01.31.15.52.23.6.36.07.13.07.75-.17 1.43Z"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/grounds_hub_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="w-7 h-7 rounded-lg bg-accent-rust/15 text-accent-rust flex items-center justify-center hover:bg-accent-rust hover:text-surface transition">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61567427603948" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" class="w-7 h-7 rounded-lg bg-primary/10 text-primary flex items-center justify-center hover:bg-primary hover:text-surface transition">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+                    </a>
+                  </div>
+                  <button type="button" data-tab-target="videos" class="text-xs font-extrabold text-accent-rust hover:underline">
+                    Videos →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Below Hero Video: Quick Overview Cards, Animated Feature Icons & Operating Hours -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 space-y-14">
+
+        <!-- Dual Quick Overview Cards: Kids Play vs Dedicated Coworking -->
+        <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+
+          <!-- Kids Play Overview Card -->
+          <div class="organic-card p-6 sm:p-8 flex flex-col justify-between group relative overflow-hidden">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-accent-rust bg-accent-rust/10 px-3 py-1 rounded-full mb-3">
+                  <svg class="w-4 h-4 anim-hop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83"/></svg>
+                  Outdoor Nature Play Zone
+                </span>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-primary">Kids Play &amp; Adventures</h2>
+              </div>
+              <div class="starburst-badge px-4 py-2 text-center shrink-0">
+                <p class="text-[11px] font-bold text-secondary leading-tight">Starts @ just</p>
+                <p class="font-display text-xl font-bold text-accent-rust leading-tight">Rs. 199</p>
+              </div>
+            </div>
+
+            <p class="text-secondary font-medium mt-3 leading-relaxed">
+              Natural sandpit, timber balance logs, climbing frames, slides, sensory tunnel, arts &amp; blackboards beneath lush trees. Single passes, playdate bundles, birthday parties &amp; memberships.
+            </p>
+
+            <div class="grid grid-cols-3 gap-2.5 my-5">
+              <div class="bg-bg-cream rounded-xl p-3 text-center border border-sage-soft/60">
+                <svg class="w-6 h-6 mx-auto text-leaf-fresh anim-swing mb-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16M8 4v9M16 4v9"/><rect x="6" y="13" width="12" height="3" rx="1"/></svg>
+                <p class="text-xs font-bold text-primary">Climbing &amp; Slides</p>
+              </div>
+              <div class="bg-bg-cream rounded-xl p-3 text-center border border-sage-soft/60">
+                <svg class="w-6 h-6 mx-auto text-accent-rust anim-hop-hover mb-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18h18"/><path d="M6 18c1-5 4-8 6-8s5 3 6 8"/><circle cx="17" cy="7" r="2"/></svg>
+                <p class="text-xs font-bold text-primary">Sandpit &amp; Logs</p>
+              </div>
+              <div class="bg-bg-cream rounded-xl p-3 text-center border border-sage-soft/60">
+                <svg class="w-6 h-6 mx-auto text-accent-gold anim-flame mb-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M12 7v4"/><path d="M12 4c.8.8.8 2 0 2.5-.8-.5-.8-1.7 0-2.5Z"/></svg>
+                <p class="text-xs font-bold text-primary">Birthday Bashes</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-sage-soft/50">
+              <span class="text-xs font-bold text-secondary">All packages customizable to your needs</span>
+              <button type="button" data-tab-target="kids-play" class="inline-flex items-center gap-1.5 bg-primary hover:bg-leaf-fresh text-surface text-sm font-bold px-5 py-2.5 rounded-full transition">
+                Explore Packages →
+              </button>
+            </div>
+          </div>
+
+          <!-- Dedicated Workspace Overview Card -->
+          <div class="organic-card p-6 sm:p-8 flex flex-col justify-between group relative overflow-hidden">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-primary bg-sage-soft/50 px-3 py-1 rounded-full mb-3">
+                  <svg class="w-4 h-4 text-leaf-fresh anim-wifi-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+                  In the Heart of Patan
+                </span>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-primary">Dedicated Workspace</h2>
+              </div>
+              <div class="bg-accent-gold text-text-dark rounded-2xl px-3.5 py-2 text-center shadow-sm shrink-0">
+                <p class="font-display text-lg font-bold leading-tight">4 Desks</p>
+                <p class="text-[11px] font-extrabold leading-tight">or 6-Seat Meeting</p>
+              </div>
+            </div>
+
+            <p class="text-secondary font-medium mt-3 leading-relaxed">
+              <span class="font-hand text-xl font-bold text-primary">“Work Focused, Feel at Home”</span> — Sound-insulated coworking room tailored for parents with small kids. Work peacefully while your children explore safely outside.
+            </p>
+
+            <div class="grid grid-cols-3 gap-2.5 my-5">
+              <div class="bg-bg-cream rounded-xl p-3 text-center border border-sage-soft/60">
+                <svg class="w-6 h-6 mx-auto text-primary anim-sound-calm mb-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6m0-6 6 6"/></svg>
+                <p class="text-xs font-bold text-primary">Sound Insulated</p>
+              </div>
+              <div class="bg-bg-cream rounded-xl p-3 text-center border border-sage-soft/60">
+                <svg class="w-6 h-6 mx-auto text-accent-gold anim-bolt-pulse mb-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                <p class="text-xs font-bold text-primary">Power Backup</p>
+              </div>
+              <div class="bg-bg-cream rounded-xl p-3 text-center border border-sage-soft/60">
+                <svg class="w-6 h-6 mx-auto text-leaf-fresh anim-steam-1 mb-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>
+                <p class="text-xs font-bold text-primary">Pantry &amp; Alma Cafe</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-sage-soft/50">
+              <span class="text-xs font-bold text-secondary">Hourly, Daily, Weekly &amp; Long-Term</span>
+              <button type="button" data-tab-target="workspace" class="inline-flex items-center gap-1.5 bg-secondary hover:bg-primary text-surface text-sm font-bold px-5 py-2.5 rounded-full transition">
+                View Workspace →
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Feature Strip -->
+        <div class="sage-panel p-6 sm:p-8 stagger-item">
+          <div class="text-center max-w-2xl mx-auto mb-7">
+            <span class="brush-ribbon font-hand text-2xl font-bold text-primary">Why Families Love Grounds Hub</span>
+            <p class="text-secondary text-sm sm:text-base font-semibold mt-2">Thoughtfully designed in Bhai Bahal for children’s wonder and parents’ peace of mind.</p>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+            <div class="bg-surface rounded-2xl p-4 text-center border border-sage-soft/60 hover:border-leaf-fresh transition group">
+              <svg class="w-8 h-8 mx-auto text-leaf-fresh anim-leaf-sway mb-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg>
+              <p class="font-display font-bold text-sm text-primary">Green Sanctuary</p>
+              <p class="text-xs text-secondary mt-0.5">Shaded courtyard trees</p>
+            </div>
+            <div class="bg-surface rounded-2xl p-4 text-center border border-sage-soft/60 hover:border-leaf-fresh transition group">
+              <svg class="w-8 h-8 mx-auto text-accent-rust anim-hop mb-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c4-4 6-7.5 6-11a6 6 0 1 0-12 0c0 3.5 2 7 6 11Z"/><circle cx="12" cy="11" r="2.5"/></svg>
+              <p class="font-display font-bold text-sm text-primary">Heart of Patan</p>
+              <p class="text-xs text-secondary mt-0.5">Pimbahal, Bhai Bahal</p>
+            </div>
+            <div class="bg-surface rounded-2xl p-4 text-center border border-sage-soft/60 hover:border-leaf-fresh transition group">
+              <svg class="w-8 h-8 mx-auto text-primary anim-chair-swivel mb-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 19v-8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8"/><path d="M12 19v3M8 22h8"/><path d="M6 15h12"/></svg>
+              <p class="font-display font-bold text-sm text-primary">Ergonomic Focus</p>
+              <p class="text-xs text-secondary mt-0.5">Quiet 4-desk office</p>
+            </div>
+            <div class="bg-surface rounded-2xl p-4 text-center border border-sage-soft/60 hover:border-leaf-fresh transition group">
+              <svg class="w-8 h-8 mx-auto text-accent-rust anim-steam-1 mb-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M8 2v2M12 2v2"/></svg>
+              <p class="font-display font-bold text-sm text-primary">The Alma Cafe</p>
+              <p class="text-xs text-secondary mt-0.5">Shared courtyard snacks</p>
+            </div>
+            <div class="bg-surface rounded-2xl p-4 text-center border border-sage-soft/60 hover:border-leaf-fresh transition group">
+              <svg class="w-8 h-8 mx-auto text-leaf-fresh anim-shutter mb-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3"/></svg>
+              <p class="font-display font-bold text-sm text-primary">Memory Frame</p>
+              <p class="text-xs text-secondary mt-0.5">Snap &amp; share moments</p>
+            </div>
+            <div class="bg-surface rounded-2xl p-4 text-center border border-sage-soft/60 hover:border-leaf-fresh transition group">
+              <svg class="w-8 h-8 mx-auto text-accent-gold anim-sparkle mb-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <p class="font-display font-bold text-sm text-primary">Lucky Draw</p>
+              <p class="text-xs text-secondary mt-0.5">Win free 1-hr playpass</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Operating Hours + Lucky Draw Promo Split -->
+        <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Operating Hours Card -->
+          <div class="lg:col-span-5 organic-card p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="flex items-center gap-2.5">
+                  <div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+                    <svg class="w-6 h-6 anim-sun-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                  </div>
+                  <h3 class="font-display text-xl font-bold text-primary">Operating Hours</h3>
+                </div>
+                <span id="liveOpenBadge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-leaf-fresh/15 text-primary">Checking...</span>
+              </div>
+
+              <div class="divide-y divide-sage-soft/60 text-sm">
+                <div class="py-3 flex justify-between items-center">
+                  <span class="font-bold text-text-dark">Monday – Thursday</span>
+                  <span class="font-extrabold text-primary bg-bg-cream px-3 py-1 rounded-full">9:00 AM – 6:00 PM</span>
+                </div>
+                <div class="py-3 flex justify-between items-center">
+                  <span class="font-bold text-text-dark">Friday <span class="text-xs text-accent-rust font-extrabold">(Extended)</span></span>
+                  <span class="font-extrabold text-accent-rust bg-accent-gold/25 px-3 py-1 rounded-full">9:00 AM – 9:00 PM</span>
+                </div>
+                <div class="py-3 flex justify-between items-center">
+                  <span class="font-bold text-text-dark">Saturday – Sunday</span>
+                  <span class="font-extrabold text-primary bg-bg-cream px-3 py-1 rounded-full">10:00 AM – 6:00 PM</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-sage-soft/50 flex items-center justify-between text-xs font-bold text-secondary">
+              <span>Bhai Bahal, Pimbahal Rd, Lalitpur</span>
+              <button type="button" data-tab-target="contact" class="text-primary hover:text-leaf-fresh underline">View Map →</button>
+            </div>
+          </div>
+
+          <!-- Instagram Lucky Draw Banner Card -->
+          <div class="lg:col-span-7 bg-gradient-to-br from-primary via-secondary to-primary text-surface rounded-3xl p-6 sm:p-8 shadow-xl relative overflow-hidden flex flex-col justify-between">
+            <div class="grid sm:grid-cols-12 gap-5 items-center relative z-10">
+              <div class="sm:col-span-7 space-y-3">
+                <span class="inline-flex items-center gap-1.5 bg-accent-gold text-text-dark text-xs font-extrabold px-3 py-1 rounded-full">
+                  <svg class="w-4 h-4 anim-sparkle" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8Z"/></svg>
+                  Instagram Lucky Draw • 5 Lucky Winners!
+                </span>
+                <h3 class="font-display text-2xl sm:text-3xl font-bold leading-snug">
+                  Win a <span class="text-accent-gold">1-Hour Free Playpass</span> (Worth Rs. 199)!
+                </h3>
+                <p class="text-bg-cream/90 text-sm font-medium">
+                  Tag, share &amp; follow <strong class="text-accent-gold">@grounds_hub_</strong> on Instagram to enter our community lucky draw!
+                </p>
+                <div class="flex flex-wrap gap-3 pt-1">
+                  <a href="https://www.instagram.com/grounds_hub_/" target="_blank" rel="noopener noreferrer"
+                     class="inline-flex items-center gap-2 bg-surface text-primary hover:bg-accent-gold hover:text-text-dark font-extrabold text-sm px-5 py-2.5 rounded-full shadow transition">
+                    <svg class="w-4 h-4 anim-shutter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+                    Follow @grounds_hub_
+                  </a>
+                  <button type="button" data-tab-target="book-now" class="inline-flex items-center gap-1.5 bg-leaf-fresh hover:bg-green-600 text-surface font-bold text-sm px-5 py-2.5 rounded-full transition">
+                    Book a Playdate Now
+                  </button>
+                </div>
+              </div>
+              <div class="sm:col-span-5">
+                <img src="information_images/information3.jpg" alt="Grounds Hub Instagram Lucky Draw" class="w-full h-52 object-cover rounded-2xl border-2 border-accent-gold/70 shadow-lg" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 2: ABOUT (Brand Story, Patan Heritage, Natural Play & Alma Cafe)
+         ==================================================================== -->
+    <section id="tab-about" class="tab-panel" role="tabpanel" aria-label="About">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-12">
+
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto space-y-3 stagger-item">
+          <span class="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-sage-soft/50 text-primary text-xs font-extrabold uppercase tracking-wider">
+            <svg class="w-4 h-4 text-leaf-fresh anim-leaf-sway" viewBox="0 0 24 24" fill="currentColor"><path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 0 0 8 20C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z"/></svg>
+            Our Story &amp; Patan Heritage
+          </span>
+          <h1 class="font-display text-3xl sm:text-5xl font-bold text-primary">
+            Come to the Grounds to <span class="hand-underline">Connect</span> with Nature &amp; Yourself
+          </h1>
+          <p class="text-secondary text-base sm:text-lg font-medium">
+            Born with our Soft Opening &amp; Open House on 19th November, Grounds Hub is a welcoming community hub in Bhai Bahal where children play freely outdoors and parents work calmly nearby.
+          </p>
+        </div>
+
+        <!-- Patan Heritage Split -->
+        <div class="grid lg:grid-cols-12 gap-8 items-center stagger-item">
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <img src="Gallery/entrance_of_grounds_hub.jpg" alt="Traditional Newari brick entrance of Grounds Hub & The Alma Cafe" class="w-full h-56 sm:h-80 object-cover rounded-3xl shadow-md border-2 border-surface" />
+            <img src="Gallery/main_ground.jpg" alt="Wooden Welcome to Grounds Hub signboard in the garden" class="w-full h-56 sm:h-80 object-cover rounded-3xl shadow-md border-2 border-surface sm:mt-6" />
+          </div>
+          <div class="lg:col-span-6 space-y-5">
+            <div class="brush-ribbon font-hand text-2xl font-bold text-primary">Rooted in Bhai Bahal, Lalitpur</div>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-primary">Traditional Newari Brick Meets Open Sky</h2>
+            <p class="text-text-dark/90 leading-relaxed font-medium">
+              Step through a carved wooden doorway and traditional Newari brick facade off Pimbahal Road into a surprisingly lush green courtyard. Beneath mature shade trees, we’ve crafted an environment free from plastic screens — built instead with smooth river stones, warm timber logs, clean sand, garden planters, and open air.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="organic-card p-4 flex items-start gap-3">
+                <div class="w-10 h-10 rounded-xl bg-leaf-fresh/15 text-leaf-fresh flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6 anim-hop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-display font-bold text-primary">Safe Natural Play</h4>
+                  <p class="text-xs text-secondary mt-0.5">Enclosed courtyard with cushioned mats, timber logs &amp; sandpit.</p>
+                </div>
+              </div>
+              <div class="organic-card p-4 flex items-start gap-3">
+                <div class="w-10 h-10 rounded-xl bg-accent-gold/25 text-primary flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6 anim-heartbeat-soft" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-display font-bold text-primary">Work-Play Balance</h4>
+                  <p class="text-xs text-secondary mt-0.5">Parents focus inside while kids explore joyfully outside.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Natural Play Philosophy 4 Pillars -->
+        <div class="sage-panel p-6 sm:p-10 stagger-item">
+          <h3 class="font-display text-2xl sm:text-3xl font-bold text-primary text-center mb-8">Our Natural Play Philosophy</h3>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="bg-surface rounded-2xl p-5 border border-sage-soft/70 space-y-2.5">
+              <div class="w-11 h-11 rounded-xl bg-accent-gold/25 text-accent-rust flex items-center justify-center">
+                <svg class="w-6 h-6 anim-hop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18h18"/><path d="M5 18c2-6 5-9 7-9s5 3 7 9"/></svg>
+              </div>
+              <h4 class="font-display font-bold text-lg text-primary">Sand &amp; River Stones</h4>
+              <p class="text-sm text-secondary">Sensory digging, pouring, and tactile discovery with clean sand and smooth river pebbles.</p>
+            </div>
+            <div class="bg-surface rounded-2xl p-5 border border-sage-soft/70 space-y-2.5">
+              <div class="w-11 h-11 rounded-xl bg-leaf-fresh/15 text-leaf-fresh flex items-center justify-center">
+                <svg class="w-6 h-6 anim-swing" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h16M7 20V8l5-4 5 4v12"/><path d="M10 14h4"/></svg>
+              </div>
+              <h4 class="font-display font-bold text-lg text-primary">Timber Logs &amp; Climbing</h4>
+              <p class="text-sm text-secondary">Gross motor balance beams, climbing frames, rope ladders, and dual slides.</p>
+            </div>
+            <div class="bg-surface rounded-2xl p-5 border border-sage-soft/70 space-y-2.5">
+              <div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+                <svg class="w-6 h-6 anim-leaf-sway" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22v-9"/><path d="M12 13c-3 0-6-2.5-6-6 3 0 6 2 6 6Z"/><path d="M12 13c3 0 6-2.5 6-6-3 0-6 2-6 6Z"/></svg>
+              </div>
+              <h4 class="font-display font-bold text-lg text-primary">Sensory Tunnel &amp; Trees</h4>
+              <p class="text-sm text-secondary">Wood-and-grass sensory walk, herb crates, and quiet shaded corners.</p>
+            </div>
+            <div class="bg-surface rounded-2xl p-5 border border-sage-soft/70 space-y-2.5">
+              <div class="w-11 h-11 rounded-xl bg-accent-rust/15 text-accent-rust flex items-center justify-center">
+                <svg class="w-6 h-6 anim-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+              </div>
+              <h4 class="font-display font-bold text-lg text-primary">Handmade Arts &amp; Chalk</h4>
+              <p class="text-sm text-secondary">Outdoor blackboards, stone painting, wooden block building &amp; guided crafts.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Partner Cafe On-Site: The Alma Cafe -->
+        <div class="organic-card p-6 sm:p-8 grid md:grid-cols-12 gap-6 items-center stagger-item">
+          <div class="md:col-span-5">
+            <img src="Gallery/main_ground_of_the_paghhe.jpg" alt="Grounds Hub colorful picket fence and The Alma Cafe courtyard seating" class="w-full h-64 object-cover rounded-2xl shadow" />
+          </div>
+          <div class="md:col-span-7 space-y-3">
+            <div class="inline-flex items-center gap-2 bg-accent-gold/30 text-primary text-xs font-extrabold px-3 py-1 rounded-full">
+              <svg class="w-4 h-4 text-accent-rust anim-steam-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M7 2v3M12 2v3"/></svg>
+              Partner Cafe On-Site
+            </div>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-primary">The Alma Cafe</h3>
+            <p class="text-secondary font-medium leading-relaxed">
+              Sharing the traditional Newari brick entrance and sunny courtyard seating, <strong>The Alma Cafe</strong> keeps parents, coworkers, and birthday guests refreshed with artisanal coffee, healthy treats, and cozy garden dining just steps away from the play fence.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-1">
+              <button type="button" data-tab-target="gallery" class="px-5 py-2.5 rounded-full bg-primary text-surface text-sm font-bold hover:bg-leaf-fresh transition">See Courtyard Photos</button>
+              <button type="button" data-tab-target="book-now" class="px-5 py-2.5 rounded-full bg-bg-cream border border-sage-soft text-primary text-sm font-bold hover:bg-sage-soft/40 transition">Plan a Visit</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 3: KIDS PLAY PACKAGES & MEMBERSHIPS (+ Toggle to Workspace)
+         ==================================================================== -->
+    <section id="tab-kids-play" class="tab-panel" role="tabpanel" aria-label="Kids Play Packages">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-10">
+
+        <!-- Interactive Packages Switcher (Kids Play <-> Dedicated Workspace) -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-surface border border-sage-soft rounded-2xl p-4 shadow-sm stagger-item">
+          <div>
+            <p class="text-xs font-extrabold uppercase tracking-wider text-secondary">Grounds Hub Offerings</p>
+            <h1 class="font-display text-2xl sm:text-3xl font-bold text-primary">Kids Play Packages &amp; Memberships</h1>
+          </div>
+          <div class="inline-flex bg-bg-cream p-1.5 rounded-full border border-sage-soft">
+            <button type="button" data-tab-target="kids-play" class="px-4 py-2 rounded-full bg-primary text-surface text-xs sm:text-sm font-extrabold shadow-sm">
+              Kids Play Packages
+            </button>
+            <button type="button" data-tab-target="workspace" class="px-4 py-2 rounded-full text-secondary hover:text-primary text-xs sm:text-sm font-bold">
+              Dedicated Workspace
+            </button>
+          </div>
+        </div>
+
+        <!-- Headline Offer Banner -->
+        <div class="bg-gradient-to-r from-sage-soft/45 via-surface to-accent-gold/25 border-2 border-sage-soft rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 stagger-item">
+          <div class="space-y-2 text-center md:text-left">
+            <div class="brush-ribbon font-hand text-2xl sm:text-3xl font-bold text-primary">Play. Explore. Grow</div>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-primary">
+              Daily Playtime starts at just <span class="text-accent-rust">Rs. 199</span>
+            </h2>
+            <p class="text-secondary font-semibold">★ All Packages can be Customized as per Your Needs ★</p>
+          </div>
+
+          <!-- Package Category Filter Pills -->
+          <div class="flex flex-wrap justify-center gap-2" id="packageFilterBtns">
+            <button type="button" data-pkg-filter="all" class="pkg-filter-btn active px-4 py-2 rounded-full text-xs font-extrabold bg-primary text-surface transition">All Plans</button>
+            <button type="button" data-pkg-filter="single" class="pkg-filter-btn px-4 py-2 rounded-full text-xs font-extrabold bg-surface border border-sage-soft text-primary hover:bg-sage-soft/40 transition">Single Play</button>
+            <button type="button" data-pkg-filter="group" class="pkg-filter-btn px-4 py-2 rounded-full text-xs font-extrabold bg-surface border border-sage-soft text-primary hover:bg-sage-soft/40 transition">Group &amp; Party</button>
+            <button type="button" data-pkg-filter="membership" class="pkg-filter-btn px-4 py-2 rounded-full text-xs font-extrabold bg-surface border border-sage-soft text-primary hover:bg-sage-soft/40 transition">Memberships</button>
+          </div>
+        </div>
+
+        <!-- Packages Grid (All 7 Packages + Lucky Draw) -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="packagesGrid">
+
+          <!-- 1. 1 Hour Play Pass -->
+          <article data-pkg-cat="single" class="package-card organic-card p-6 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-sage-soft/50 text-primary">Single Play</span>
+                <div class="w-11 h-11 rounded-2xl bg-accent-rust/10 text-accent-rust flex items-center justify-center">
+                  <svg class="w-6 h-6 anim-hourglass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 22h14M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></svg>
+                </div>
+              </div>
+              <h3 class="font-display text-xl font-bold text-primary">1 Hour Play Pass</h3>
+              <p class="font-display text-2xl font-bold text-accent-rust mt-1">Starting at Rs. 199</p>
+              <p class="text-sm text-secondary font-medium mt-3">1 full hour of open outdoor garden play across our natural courtyard.</p>
+            </div>
+            <button type="button" data-book-service="1-Hr Play Pass (Rs. 199)" class="mt-6 w-full py-2.5 rounded-xl bg-primary hover:bg-leaf-fresh text-surface text-sm font-bold transition">
+              Book 1-Hour Pass
+            </button>
+          </article>
+
+          <!-- 2. 3 Hour Adventure Pass -->
+          <article data-pkg-cat="single" class="package-card organic-card p-6 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-sage-soft/50 text-primary">Single Play</span>
+                <div class="w-11 h-11 rounded-2xl bg-leaf-fresh/15 text-leaf-fresh flex items-center justify-center">
+                  <svg class="w-6 h-6 anim-swing" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 22V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v18"/><path d="M4 10h16M4 16h16"/></svg>
+                </div>
+              </div>
+              <h3 class="font-display text-xl font-bold text-primary">3 Hour Adventure Pass</h3>
+              <p class="text-xs font-bold text-leaf-fresh mt-1">Most Popular Afternoon Pass</p>
+              <p class="text-sm text-secondary font-medium mt-3">Extended 3-hour access to climbing frames, sandpit, slides, and nature trails.</p>
+            </div>
+            <button type="button" data-book-service="3-Hr Adventure Pass" class="mt-6 w-full py-2.5 rounded-xl bg-primary hover:bg-leaf-fresh text-surface text-sm font-bold transition">
+              Book 3-Hr Adventure
+            </button>
+          </article>
+
+          <!-- 3. Whole Day Unlimited Fun -->
+          <article data-pkg-cat="single" class="package-card organic-card p-6 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-sage-soft/50 text-primary">Single Play</span>
+                <div class="w-11 h-11 rounded-2xl bg-accent-gold/25 text-primary flex items-center justify-center">
+                  <svg class="w-6 h-6 anim-sun-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2"/></svg>
+                </div>
+              </div>
+              <h3 class="font-display text-xl font-bold text-primary">Whole Day Unlimited Fun</h3>
+              <p class="text-xs font-bold text-secondary mt-1">Open to Close Access</p>
+              <p class="text-sm text-secondary font-medium mt-3">Full-day open play access during operating hours — ideal for full-day coworking parents.</p>
+            </div>
+            <button type="button" data-book-service="Whole Day Unlimited Fun" class="mt-6 w-full py-2.5 rounded-xl bg-primary hover:bg-leaf-fresh text-surface text-sm font-bold transition">
+              Book Whole Day
+            </button>
+          </article>
+
+          <!-- 4. Mini Playdate Bundle -->
+          <article data-pkg-cat="group" class="package-card organic-card p-6 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-accent-gold/35 text-text-dark">For 5 to 8 Kids</span>
+                <div class="w-11 h-11 rounded-2xl bg-leaf-fresh/15 text-leaf-fresh flex items-center justify-center">
+                  <svg class="w-6 h-6 anim-hop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+              </div>
+              <h3 class="font-display text-xl font-bold text-primary">Mini Playdate Bundle</h3>
+              <p class="text-xs font-bold text-secondary mt-1">Group Bundle • 2 Full Hours</p>
+              <p class="text-sm text-secondary font-medium mt-3">For 5 to 8 kids — includes 2 full hours of open play together in the garden.</p>
+            </div>
+            <button type="button" data-book-service="Mini Playdate Bundle (5-8 kids)" class="mt-6 w-full py-2.5 rounded-xl bg-secondary hover:bg-primary text-surface text-sm font-bold transition">
+              Book Playdate Bundle
+            </button>
+          </article>
+
+          <!-- 5. Birthday Bash Package -->
+          <article data-pkg-cat="group" class="package-card organic-card p-6 flex flex-col justify-between group border-accent-gold">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-accent-gold text-text-dark">For 10 to 15 Kids</span>
+                <div class="w-11 h-11 rounded-2xl bg-accent-rust/15 text-accent-rust flex items-center justify-center">
+                  <svg class="w-6 h-6 anim-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M12 7v4"/><path d="M12 3c1 1 1 2.4 0 3-1-.6-1-2 0-3Z"/></svg>
+                </div>
+              </div>
+              <h3 class="font-display text-xl font-bold text-primary">Birthday Bash Package</h3>
+              <p class="text-xs font-bold text-accent-rust mt-1">Party Package • 2.5 Hours + Cake Zone</p>
+              <p class="text-sm text-secondary font-medium mt-3">For 10 to 15 kids — 2.5 hours play access + dedicated cake cutting zone.</p>
+            </div>
+            <button type="button" data-book-service="Birthday Bash Package (10-15 kids)" class="mt-6 w-full py-2.5 rounded-xl bg-accent-rust hover:bg-primary text-surface text-sm font-bold transition">
+              Plan Birthday Bash
+            </button>
+          </article>
+
+          <!-- 6. Private Grounds Buyout -->
+          <article data-pkg-cat="group" class="package-card organic-card p-6 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-primary text-accent-gold">Up to 20 Kids</span>
+                <div class="w-11 h-11 rounded-2xl bg-primary/10 text-primary flex items-center justify-center">
+                  <svg class="w-6 h-6 anim-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </div>
+              </div>
+              <h3 class="font-display text-xl font-bold text-primary">Private Grounds Buyout</h3>
+              <p class="text-xs font-bold text-secondary mt-1">Private Event • Closed to Public</p>
+              <p class="text-sm text-secondary font-medium mt-3">For up to 20 kids — 3 hours full access to Grounds Hub exclusively for your group.</p>
+            </div>
+            <button type="button" data-book-service="Private Grounds Buyout (up to 20 kids)" class="mt-6 w-full py-2.5 rounded-xl bg-primary hover:bg-leaf-fresh text-surface text-sm font-bold transition">
+              Inquire Private Buyout
+            </button>
+          </article>
+
+          <!-- 7. Individual or Siblings Plan (Membership) -->
+          <article data-pkg-cat="membership" class="package-card organic-card p-6 flex flex-col justify-between sm:col-span-2 lg:col-span-2 bg-gradient-to-br from-surface to-sage-soft/25">
+            <div class="grid md:grid-cols-12 gap-5 items-center">
+              <div class="md:col-span-8 space-y-2">
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-secondary text-surface">Memberships</span>
+                  <span class="text-xs font-bold text-accent-rust">Weekly • Monthly • Yearly Plans</span>
+                </div>
+                <h3 class="font-display text-2xl font-bold text-primary">Individual or Siblings Plan</h3>
+                <p class="text-sm text-secondary font-medium">
+                  Full access to Grounds Hub, priority invites &amp; discounts to seasonal events, and exclusive member benefits for one child or siblings.
+                </p>
+              </div>
+              <div class="md:col-span-4 flex flex-col items-stretch gap-2.5">
+                <div class="w-12 h-12 mx-auto rounded-2xl bg-accent-gold/30 text-primary flex items-center justify-center">
+                  <svg class="w-7 h-7 anim-float" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <button type="button" data-book-service="Individual / Siblings Membership" class="w-full py-2.5 rounded-xl bg-primary hover:bg-leaf-fresh text-surface text-sm font-bold transition">
+                  Join Membership
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Instagram Lucky Draw Card -->
+          <article data-pkg-cat="membership" class="package-card rounded-3xl p-6 bg-primary text-surface flex flex-col justify-between shadow-xl">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-accent-gold text-text-dark">Social Promo</span>
+                <svg class="w-7 h-7 text-accent-gold anim-shutter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              </div>
+              <h3 class="font-display text-xl font-bold text-accent-gold">Instagram Lucky Draw</h3>
+              <p class="text-sm text-bg-cream/90 mt-2">
+                Tag, share &amp; follow <strong>@grounds_hub_</strong> on Instagram to enter; <strong>5 Lucky Winners</strong> win a 1-Hour Free Playpass (worth Rs. 199)!
+              </p>
+            </div>
+            <a href="https://www.instagram.com/grounds_hub_/" target="_blank" rel="noopener noreferrer" class="mt-5 w-full text-center py-2.5 rounded-xl bg-accent-gold text-text-dark font-extrabold text-sm hover:bg-yellow-300 transition">
+              Enter on Instagram →
+            </a>
+          </article>
+
+        </div>
+
+        <!-- Interactive Custom Package Builder -->
+        <div class="sage-panel p-6 sm:p-8 stagger-item">
+          <div class="grid lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-5 space-y-2">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-accent-rust">Interactive Estimator</span>
+              <h3 class="font-display text-2xl font-bold text-primary">Customize Your Play Package</h3>
+              <p class="text-sm text-secondary font-medium">Select plan type &amp; number of children to pre-fill your WhatsApp inquiry or booking request.</p>
+            </div>
+            <div class="lg:col-span-7 bg-surface rounded-2xl p-5 border border-sage-soft grid sm:grid-cols-3 gap-4 items-end">
+              <div>
+                <label for="calcPlan" class="block text-xs font-extrabold text-primary mb-1.5">Select Plan</label>
+                <select id="calcPlan" class="w-full rounded-xl border border-sage-soft bg-bg-cream px-3 py-2.5 text-sm font-bold text-text-dark">
+                  <option value="1-Hr Play Pass">1-Hr Play Pass (Rs. 199+)</option>
+                  <option value="3-Hr Adventure Pass">3-Hr Adventure Pass</option>
+                  <option value="Whole Day Unlimited Fun">Whole Day Unlimited</option>
+                  <option value="Mini Playdate Bundle">Mini Playdate (5–8 kids)</option>
+                  <option value="Birthday Bash Package">Birthday Bash (10–15 kids)</option>
+                  <option value="Private Grounds Buyout">Private Buyout (up to 20)</option>
+                  <option value="Membership Plan">Membership (Weekly/Monthly/Yearly)</option>
+                </select>
+              </div>
+              <div>
+                <label for="calcKids" class="block text-xs font-extrabold text-primary mb-1.5">Number of Kids</label>
+                <input id="calcKids" type="number" min="1" max="25" value="2" class="w-full rounded-xl border border-sage-soft bg-bg-cream px-3 py-2.5 text-sm font-bold text-text-dark" />
+              </div>
+              <button id="calcBookBtn" type="button" class="w-full py-2.5 px-4 rounded-xl bg-leaf-fresh hover:bg-primary text-surface font-extrabold text-sm transition shadow">
+                Pre-Fill Booking →
+              </button>
+            </div>
+          </div>
+          <p id="calcEstimateNote" class="mt-3 text-xs font-bold text-primary"></p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 4: DEDICATED WORKSPACE ("in the Heart of Patan")
+         ==================================================================== -->
+    <section id="tab-workspace" class="tab-panel" role="tabpanel" aria-label="Dedicated Workspace">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-12">
+
+        <!-- Interactive Switcher (Kids Play <-> Dedicated Workspace) -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-surface border border-sage-soft rounded-2xl p-4 shadow-sm stagger-item">
+          <div>
+            <p class="text-xs font-extrabold uppercase tracking-wider text-secondary">Coworking in Patan</p>
+            <h1 class="font-display text-2xl sm:text-3xl font-bold text-primary">Dedicated Workspace <span class="font-hand text-3xl text-secondary">in the Heart of Patan</span></h1>
+          </div>
+          <div class="inline-flex bg-bg-cream p-1.5 rounded-full border border-sage-soft">
+            <button type="button" data-tab-target="kids-play" class="px-4 py-2 rounded-full text-secondary hover:text-primary text-xs sm:text-sm font-bold">
+              Kids Play Packages
+            </button>
+            <button type="button" data-tab-target="workspace" class="px-4 py-2 rounded-full bg-primary text-surface text-xs sm:text-sm font-extrabold shadow-sm">
+              Dedicated Workspace
+            </button>
+          </div>
+        </div>
+
+        <!-- Workspace Hero Split -->
+        <div class="grid lg:grid-cols-12 gap-8 items-center stagger-item">
+          <div class="lg:col-span-6 space-y-5">
+            <div class="flex flex-wrap gap-2">
+              <span class="font-hand text-2xl font-bold bg-accent-gold/40 text-primary px-4 py-1 rounded-full">“Work Focused, Feel at Home”</span>
+              <span class="font-hand text-2xl font-bold bg-sage-soft/50 text-primary px-4 py-1 rounded-full">“Step out for a change!”</span>
+            </div>
+
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-primary leading-tight">
+              A Peaceful, Distraction-Free Room Built for <span class="hand-underline">Working Parents</span>
+            </h2>
+
+            <p class="text-text-dark/90 font-medium leading-relaxed">
+              Enjoy a quiet, ergonomic work environment right in Bhai Bahal, Patan. Preference is given to parents with small kids, because Grounds Hub features an entire outdoor natural playground for your children to explore safely while you get your work done.
+            </p>
+
+            <!-- Interactive Room Mode Visualizer (4 Dedicated Desks vs 6-Person Meeting Room) -->
+            <div class="organic-card p-5 space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-secondary">Configurable Room Layout</span>
+                <div class="inline-flex bg-bg-cream rounded-full p-1 border border-sage-soft">
+                  <button type="button" data-ws-mode="desks" class="ws-mode-btn active px-3.5 py-1 rounded-full text-xs font-extrabold bg-primary text-surface transition">4 Dedicated Desks</button>
+                  <button type="button" data-ws-mode="meeting" class="ws-mode-btn px-3.5 py-1 rounded-full text-xs font-extrabold text-secondary hover:text-primary transition">6-Person Meeting Room</button>
+                </div>
+              </div>
+              <div id="wsModeDetails" class="bg-bg-cream rounded-xl p-4 border border-sage-soft/70 flex items-center justify-between gap-4">
+                <div>
+                  <h4 class="font-display font-bold text-primary text-lg">4 Dedicated Working Spaces</h4>
+                  <p class="text-xs sm:text-sm text-secondary mt-0.5">Individual ergonomic desks with swivel chairs, power outlets &amp; quiet insulation.</p>
+                </div>
+                <span class="shrink-0 font-display font-bold text-xl bg-accent-gold text-text-dark px-3.5 py-2 rounded-xl">4 Seats</span>
+              </div>
+            </div>
+
+            <!-- Booking Flexibility -->
+            <div class="bg-primary text-surface rounded-2xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-accent-gold">Flexible Plans</p>
+                <p class="font-bold text-sm sm:text-base mt-0.5">Hourly, Daily, Weekly &amp; Long-Term Rentals</p>
+                <p class="font-hand text-xl text-bg-cream/90">“Feel free to visit and ask for price”</p>
+              </div>
+              <button type="button" data-book-service="Coworking Desk (Hourly/Daily/Weekly)" class="shrink-0 bg-accent-gold hover:bg-yellow-300 text-text-dark font-extrabold text-sm px-5 py-2.5 rounded-full transition">
+                Reserve a Desk →
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <img src="information_images/information2.jpg" alt="Grounds Hub Dedicated Workspace 4 desks and amenities" class="w-full rounded-3xl shadow-lg border-2 border-surface object-cover" />
+            <img src="information_images/infromation.jpg" alt="Step out for a change workspace and garden playground" class="w-full rounded-3xl shadow-lg border-2 border-surface object-cover sm:mt-6" />
+          </div>
+        </div>
+
+        <!-- All 7 Included Amenities with Custom Animated SVG Icons -->
+        <div class="sage-panel p-6 sm:p-10 stagger-item">
+          <div class="text-center max-w-2xl mx-auto mb-8">
+            <span class="brush-ribbon font-hand text-2xl font-bold text-primary">Everything You Need to Focus</span>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-primary mt-2">Included Workspace Amenities</h3>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+            <!-- 1. Sound-insulated room -->
+            <div class="organic-card p-5 flex items-start gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 anim-sound-calm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6m0-6 6 6"/></svg>
+              </div>
+              <div>
+                <h4 class="font-display font-bold text-primary">Sound-Insulated Room</h4>
+                <p class="text-xs text-secondary mt-1">Acoustically quiet environment for calls &amp; deep focus.</p>
+              </div>
+            </div>
+
+            <!-- 2. Ergonomic workstations -->
+            <div class="organic-card p-5 flex items-start gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-leaf-fresh/15 text-leaf-fresh flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 anim-chair-swivel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v6"/><path d="M5 14h14a2 2 0 0 1 2 2v1H3v-1a2 2 0 0 1 2-2Z"/><path d="M12 17v4m-4 0h8"/></svg>
+              </div>
+              <div>
+                <h4 class="font-display font-bold text-primary">Ergonomic Workstations</h4>
+                <p class="text-xs text-secondary mt-1">Spacious timber-top desks &amp; comfortable swivel chairs.</p>
+              </div>
+            </div>
+
+            <!-- 3. High-speed Wi-Fi -->
+            <div class="organic-card p-5 flex items-start gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-accent-gold/25 text-primary flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path class="anim-wifi-3" d="M2 8.82a15 15 0 0 1 20 0"/>
+                  <path class="anim-wifi-2" d="M5 12.859a10 10 0 0 1 14 0"/>
+                  <path class="anim-wifi-1" d="M8.5 16.429a5 5 0 0 1 7 0"/>
+                  <circle cx="12" cy="20" r="1" fill="currentColor"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-display font-bold text-primary">High-Speed Wi-Fi</h4>
+                <p class="text-xs text-secondary mt-1">Fast, reliable fiber internet for remote work &amp; video meetings.</p>
+              </div>
+            </div>
+
+            <!-- 4. Reliable electricity backup -->
+            <div class="organic-card p-5 flex items-start gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-accent-gold/25 text-accent-rust flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 anim-bolt-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <div>
+                <h4 class="font-display font-bold text-primary">Electricity Backup</h4>
+                <p class="text-xs text-secondary mt-1">Reliable power backup throughout all business hours.</p>
+              </div>
+            </div>
+
+            <!-- 5. Shared pantry, washroom & reception -->
+            <div class="organic-card p-5 flex items-start gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-accent-rust/10 text-accent-rust flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                  <path class="anim-steam-1" d="M7 2v3"/><path class="anim-steam-2" d="M12 2v3"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-display font-bold text-primary">Pantry, Washroom &amp; Reception</h4>
+                <p class="text-xs text-secondary mt-1">Shared pantry conveniences, clean washroom &amp; friendly reception.</p>
+              </div>
+            </div>
+
+            <!-- 6. Daily housekeeping & maintenance -->
+            <div class="organic-card p-5 flex items-start gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-leaf-fresh/15 text-leaf-fresh flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 anim-broom-sweep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m14 4-4 7"/><path d="m5 15 5-4 4 4-3 6H3l2-6Z"/><path d="M18 3l3 3"/></svg>
+              </div>
+              <div>
+                <h4 class="font-display font-bold text-primary">Daily Housekeeping</h4>
+                <p class="text-xs text-secondary mt-1">Spotless daily cleaning &amp; attentive space maintenance.</p>
+              </div>
+            </div>
+
+            <!-- 7. Common hall access -->
+            <div class="organic-card p-5 flex items-start gap-3.5 sm:col-span-2">
+              <div class="w-12 h-12 rounded-2xl bg-sage-soft/60 text-primary flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 anim-cushion" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"/><path d="M2 11v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H6v-2a2 2 0 0 0-4 0Z"/><path d="M4 18v2M20 18v2"/></svg>
+              </div>
+              <div>
+                <h4 class="font-display font-bold text-primary">Common Hall Access <span class="text-xs font-bold text-secondary">(Subject to availability)</span></h4>
+                <p class="text-xs sm:text-sm text-secondary mt-1">Access to our airy common hall for informal chats, breaks, or stepping outside to check on your little ones.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 5: GALLERY (Filterable Masonry Photo Gallery + Lightbox Modal)
+         ==================================================================== -->
+    <section id="tab-gallery" class="tab-panel" role="tabpanel" aria-label="Gallery">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-8">
+
+        <div class="text-center max-w-2xl mx-auto space-y-2 stagger-item">
+          <div class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-secondary bg-sage-soft/50 px-3.5 py-1 rounded-full">
+            <svg class="w-4 h-4 text-leaf-fresh anim-shutter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3"/></svg>
+            Snap the Moment, Save the Memory
+          </div>
+          <h1 class="font-display text-3xl sm:text-4xl font-bold text-primary">Life at Grounds Hub</h1>
+          <p class="text-secondary text-sm sm:text-base font-medium">Explore our carved Newari entrance, garden sandpit, coworking room &amp; joyful community memories.</p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="flex flex-wrap justify-center gap-2 stagger-item" id="galleryFilters">
+          <button type="button" data-gallery-cat="all" class="gal-filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-primary text-surface shadow transition">All Photos</button>
+          <button type="button" data-gallery-cat="entrance" class="gal-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-surface border border-sage-soft text-primary hover:bg-sage-soft/40 transition">Entrance &amp; Garden</button>
+          <button type="button" data-gallery-cat="kids" class="gal-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-surface border border-sage-soft text-primary hover:bg-sage-soft/40 transition">Kids Play &amp; Sandpit</button>
+          <button type="button" data-gallery-cat="workspace" class="gal-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-surface border border-sage-soft text-primary hover:bg-sage-soft/40 transition">Dedicated Workspace</button>
+          <button type="button" data-gallery-cat="events" class="gal-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-surface border border-sage-soft text-primary hover:bg-sage-soft/40 transition">Photo Frame &amp; Events</button>
+        </div>
+
+        <!-- Masonry Gallery Grid (populated & enhanced via JS for seamless Lightbox indexing) -->
+        <div id="masonryGallery" class="masonry-grid stagger-item"></div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 6: VIDEOS (Promotional Garden Film, Reels & Custom Controls)
+         ==================================================================== -->
+    <section id="tab-videos" class="tab-panel" role="tabpanel" aria-label="Videos">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-10">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 stagger-item">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-sage-soft/50 text-primary text-xs font-extrabold uppercase tracking-wider mb-2">
+              <svg class="w-4 h-4 text-leaf-fresh anim-reel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/></svg>
+              Video Showcase Hub
+            </span>
+            <h1 class="font-display text-3xl sm:text-4xl font-bold text-primary">Walk Through Grounds Hub</h1>
+            <p class="text-secondary text-sm sm:text-base font-medium mt-1">Watch our main entrance &amp; garden film, vertical social reels, and coworking room walkthrough.</p>
+          </div>
+
+          <button type="button" data-nature-sound-toggle class="nature-sound-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-surface border border-sage-soft text-primary text-xs sm:text-sm font-extrabold hover:bg-sage-soft/40 transition shadow-sm">
+            <svg class="w-4 h-4 text-leaf-fresh anim-leaf-sway" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/></svg>
+            <span class="nature-sound-label">Play Birds &amp; Kids Play Sound</span>
+          </button>
+        </div>
+
+        <!-- Main Feature Promotional Video + Workspace Tour -->
+        <div class="grid lg:grid-cols-12 gap-6 stagger-item">
+          <div class="lg:col-span-7 organic-card overflow-hidden">
+            <div class="relative bg-primary aspect-video">
+              <video class="hub-video w-full h-full object-cover" playsinline muted loop poster="Gallery/main_ground.jpg" preload="metadata">
+                <source src="main_video.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="p-5 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <span class="text-xs font-extrabold uppercase text-accent-rust">Featured Main Video</span>
+                <h3 class="font-display text-xl font-bold text-primary">Grounds Hub — Play. Explore. Grow.</h3>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" class="video-toggle-play px-4 py-2 rounded-xl bg-primary text-surface text-xs font-bold hover:bg-leaf-fresh transition">Play</button>
+                <button type="button" class="video-toggle-mute px-4 py-2 rounded-xl bg-bg-cream border border-sage-soft text-primary text-xs font-bold hover:bg-sage-soft/40 transition">Unmute</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 organic-card overflow-hidden flex flex-col justify-between">
+            <div class="relative bg-primary aspect-video">
+              <video class="hub-video w-full h-full object-cover" playsinline muted loop poster="information_images/information2.jpg" preload="metadata">
+                <source src="videos/workspace-tour.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="p-5 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <span class="text-xs font-extrabold uppercase text-secondary">Coworking Walkthrough</span>
+                <h3 class="font-display text-xl font-bold text-primary">Dedicated Workspace in Patan</h3>
+                <p class="text-xs text-secondary mt-0.5">4 quiet desks &amp; outdoor playground view</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" class="video-toggle-play px-4 py-2 rounded-xl bg-primary text-surface text-xs font-bold hover:bg-leaf-fresh transition">Play</button>
+                <button type="button" class="video-toggle-mute px-4 py-2 rounded-xl bg-bg-cream border border-sage-soft text-primary text-xs font-bold hover:bg-sage-soft/40 transition">Unmute</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vertical Social Media Reels (9:16) -->
+        <div class="sage-panel p-6 sm:p-8 stagger-item">
+          <div class="flex items-center justify-between flex-wrap gap-2 mb-6">
+            <div>
+              <h2 class="font-display text-2xl font-bold text-primary">Vertical Social Reels</h2>
+              <p class="text-xs sm:text-sm text-secondary font-medium">Short clips made for sharing on <a href="https://www.instagram.com/grounds_hub_/" target="_blank" rel="noopener noreferrer" class="underline font-bold text-primary">@grounds_hub_</a></p>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Reel 1 -->
+            <div class="organic-card overflow-hidden max-w-xs mx-auto w-full">
+              <div class="relative aspect-[9/16] bg-primary">
+                <video class="hub-video w-full h-full object-cover" playsinline muted loop poster="Gallery/kids_wooden_playing.jpg" preload="metadata">
+                  <source src="videos/kids-play-reel.mp4" type="video/mp4" />
+                </video>
+                <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 bg-primary/80 backdrop-blur-sm text-surface px-3 py-2 rounded-xl">
+                  <span class="text-xs font-bold">Kids Crafts &amp; Play</span>
+                  <div class="flex gap-1.5">
+                    <button type="button" class="video-toggle-play px-2.5 py-1 rounded-lg bg-accent-gold text-text-dark text-xs font-extrabold">Play</button>
+                    <button type="button" class="video-toggle-mute px-2.5 py-1 rounded-lg bg-surface/20 text-surface text-xs font-bold">Unmute</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Reel 2 -->
+            <div class="organic-card overflow-hidden max-w-xs mx-auto w-full">
+              <div class="relative aspect-[9/16] bg-primary">
+                <video class="hub-video w-full h-full object-cover" playsinline muted loop poster="Gallery/ground_hub_night_view.jpg" preload="metadata">
+                  <source src="videos/garden-evening-tour.mp4" type="video/mp4" />
+                </video>
+                <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 bg-primary/80 backdrop-blur-sm text-surface px-3 py-2 rounded-xl">
+                  <span class="text-xs font-bold">Garden &amp; Night Lights</span>
+                  <div class="flex gap-1.5">
+                    <button type="button" class="video-toggle-play px-2.5 py-1 rounded-lg bg-accent-gold text-text-dark text-xs font-extrabold">Play</button>
+                    <button type="button" class="video-toggle-mute px-2.5 py-1 rounded-lg bg-surface/20 text-surface text-xs font-bold">Unmute</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Reel 3: Lucky Draw & Open House Promo Card -->
+            <div class="organic-card p-6 flex flex-col justify-between max-w-xs mx-auto w-full bg-gradient-to-b from-surface to-sage-soft/30">
+              <div class="space-y-3">
+                <img src="information_images/information3.jpg" alt="Instagram Reel Promo" class="w-full h-64 object-cover rounded-2xl shadow-sm" />
+                <h3 class="font-display text-xl font-bold text-primary">Share Our Reels &amp; Win!</h3>
+                <p class="text-sm text-secondary font-medium">Tag &amp; follow <strong>@grounds_hub_</strong> on Instagram — 5 lucky winners receive a free 1-Hour Playpass worth Rs. 199.</p>
+              </div>
+              <a href="https://www.instagram.com/grounds_hub_/" target="_blank" rel="noopener noreferrer" class="mt-4 w-full text-center py-2.5 rounded-xl bg-primary hover:bg-leaf-fresh text-surface text-sm font-bold transition">
+                Visit @grounds_hub_
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 7: BOOK NOW (Interactive Booking & WhatsApp / Callback Generator)
+         ==================================================================== -->
+    <section id="tab-book-now" class="tab-panel" role="tabpanel" aria-label="Book Now">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-8">
+
+        <div class="text-center max-w-2xl mx-auto space-y-2 stagger-item">
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-accent-gold/35 text-primary text-xs font-extrabold uppercase tracking-wider">
+            <svg class="w-4 h-4 anim-cal-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="m9 16 2 2 4-4"/></svg>
+            Instant WhatsApp &amp; Callback Booking
+          </span>
+          <h1 class="font-display text-3xl sm:text-4xl font-bold text-primary">Book Your Playtime or Desk</h1>
+          <p class="text-secondary text-sm sm:text-base font-medium">Select your service, date, and guest count — send directly to our WhatsApp (<strong>9718114114</strong>) or request an instant callback.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-start stagger-item">
+          <!-- Booking Form -->
+          <form id="bookingForm" class="lg:col-span-7 organic-card p-6 sm:p-8 space-y-5">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="bookName" class="block text-xs font-extrabold uppercase tracking-wider text-primary mb-1.5">Your Name *</label>
+                <input id="bookName" type="text" required placeholder="e.g. Sita Maharjan" class="w-full rounded-xl border border-sage-soft bg-bg-cream px-4 py-3 text-sm font-semibold focus:outline-none focus:border-leaf-fresh" />
+              </div>
+              <div>
+                <label for="bookPhone" class="block text-xs font-extrabold uppercase tracking-wider text-primary mb-1.5">Phone / WhatsApp *</label>
+                <input id="bookPhone" type="tel" required placeholder="e.g. 98XXXXXXXX" class="w-full rounded-xl border border-sage-soft bg-bg-cream px-4 py-3 text-sm font-semibold focus:outline-none focus:border-leaf-fresh" />
+              </div>
+            </div>
+
+            <div>
+              <label for="bookService" class="block text-xs font-extrabold uppercase tracking-wider text-primary mb-1.5">Select Service / Package *</label>
+              <select id="bookService" class="w-full rounded-xl border border-sage-soft bg-bg-cream px-4 py-3 text-sm font-bold text-text-dark focus:outline-none focus:border-leaf-fresh">
+                <option value="1-Hr Play Pass (Rs. 199)">1-Hr Play Pass (Starting at Rs. 199)</option>
+                <option value="3-Hr Adventure Pass">3-Hr Adventure Pass</option>
+                <option value="Whole Day Unlimited Fun">Whole Day Unlimited Fun</option>
+                <option value="Mini Playdate Bundle (5-8 kids)">Mini Playdate Bundle (5 to 8 kids, 2 hrs)</option>
+                <option value="Birthday Bash Package (10-15 kids)">Birthday Bash Package (10 to 15 kids, 2.5 hrs + Cake Zone)</option>
+                <option value="Private Grounds Buyout (up to 20 kids)">Private Grounds Buyout (up to 20 kids, 3 hrs)</option>
+                <option value="Individual / Siblings Membership">Individual or Siblings Membership (Weekly/Monthly/Yearly)</option>
+                <option value="Coworking Desk (Hourly/Daily/Weekly)">Dedicated Coworking Desk (Hourly / Daily / Weekly)</option>
+                <option value="Meeting Space (Up to 6 People)">Meeting Space (Up to 6 People)</option>
+              </select>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div>
+                <label for="bookDate" class="block text-xs font-extrabold uppercase tracking-wider text-primary mb-1.5">Preferred Date *</label>
+                <input id="bookDate" type="date" required class="w-full rounded-xl border border-sage-soft bg-bg-cream px-3.5 py-3 text-sm font-semibold focus:outline-none focus:border-leaf-fresh" />
+              </div>
+              <div>
+                <label for="bookTime" class="block text-xs font-extrabold uppercase tracking-wider text-primary mb-1.5">Preferred Time *</label>
+                <input id="bookTime" type="time" value="10:30" required class="w-full rounded-xl border border-sage-soft bg-bg-cream px-3.5 py-3 text-sm font-semibold focus:outline-none focus:border-leaf-fresh" />
+              </div>
+              <div>
+                <label for="bookGuests" class="block text-xs font-extrabold uppercase tracking-wider text-primary mb-1.5">Kids / Guests</label>
+                <input id="bookGuests" type="number" min="1" max="30" value="1" class="w-full rounded-xl border border-sage-soft bg-bg-cream px-3.5 py-3 text-sm font-bold focus:outline-none focus:border-leaf-fresh" />
+              </div>
+            </div>
+
+            <div>
+              <label for="bookNotes" class="block text-xs font-extrabold uppercase tracking-wider text-primary mb-1.5">Custom Requests / Ages / Alma Cafe Note</label>
+              <textarea id="bookNotes" rows="3" placeholder="e.g. Bringing 1 toddler (age 3) + 1 coworking desk needed, or cake-cutting setup details..." class="w-full rounded-xl border border-sage-soft bg-bg-cream px-4 py-3 text-sm font-medium focus:outline-none focus:border-leaf-fresh"></textarea>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-3 pt-2">
+              <button type="submit" class="inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-leaf-fresh hover:bg-primary text-surface font-extrabold text-sm shadow-lg transition">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                Send via WhatsApp
+              </button>
+              <button id="callbackBtn" type="button" class="inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-primary hover:bg-secondary text-surface font-extrabold text-sm shadow transition">
+                <svg class="w-5 h-5 anim-cal-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Request Callback
+              </button>
+            </div>
+          </form>
+
+          <!-- Live WhatsApp Message Preview & Hours Info -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="sage-panel p-6 space-y-3">
+              <div class="flex items-center justify-between">
+                <h3 class="font-display text-lg font-bold text-primary">Live WhatsApp Preview</h3>
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-surface text-leaf-fresh">To: +977 9718114114</span>
+              </div>
+              <pre id="whatsappPreview" class="whitespace-pre-wrap font-sans text-xs sm:text-sm bg-surface rounded-2xl p-4 border border-sage-soft text-text-dark leading-relaxed"></pre>
+            </div>
+
+            <div id="bookingConfirmation" class="hidden organic-card p-5 border-2 border-leaf-fresh bg-leaf-fresh/10 space-y-2">
+              <div class="flex items-center gap-2 text-primary font-display font-bold text-lg">
+                <svg class="w-6 h-6 text-leaf-fresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                <span>Request Ready!</span>
+              </div>
+              <p id="bookingConfText" class="text-sm text-text-dark font-medium"></p>
+            </div>
+
+            <div class="organic-card p-5 flex items-center gap-4">
+              <img src="Images/logo.webp" alt="Grounds Hub" class="w-14 h-14 object-contain rounded-xl bg-bg-cream p-1" />
+              <div class="text-xs sm:text-sm">
+                <p class="font-display font-bold text-primary text-base">Prefer to call directly?</p>
+                <p class="text-secondary font-medium">Mon–Thu 9–6 • Fri 9–9 • Sat–Sun 10–6</p>
+                <a href="tel:+9779718114114" class="inline-block mt-1 font-extrabold text-accent-rust hover:underline">+977 971-8114114 →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 8: CONTACT (Click-to-Call, Google Map, Hours & Social Links)
+         ==================================================================== -->
+    <section id="tab-contact" class="tab-panel" role="tabpanel" aria-label="Contact">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-10">
+
+        <div class="text-center max-w-2xl mx-auto space-y-2 stagger-item">
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-sage-soft/50 text-primary text-xs font-extrabold uppercase tracking-wider">
+            <svg class="w-4 h-4 text-accent-rust anim-pin-bob" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Find Us in Patan
+          </span>
+          <h1 class="font-display text-3xl sm:text-4xl font-bold text-primary">Visit Grounds Hub</h1>
+          <p class="text-secondary text-sm sm:text-base font-medium">Bhai Bahal, Pimbahal Rd, Lalitpur 44700 — Shared entrance with The Alma Cafe.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 stagger-item">
+          <!-- Contact Info & Socials -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="organic-card p-6 space-y-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-primary text-accent-gold flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5 anim-pin-bob" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-primary">Address</h3>
+                  <p class="text-sm text-secondary font-medium">Bhai Bahal, Pimbahal Rd, Lalitpur 44700<br />(Heart of Patan, Nepal)</p>
+                  <a href="https://maps.app.goo.gl/rfFNBMV7hsSTsfUk6" target="_blank" rel="noopener noreferrer" class="inline-block mt-1 text-xs font-extrabold text-accent-rust hover:underline">Open in Google Maps →</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5 pt-3 border-t border-sage-soft/50">
+                <div class="w-11 h-11 rounded-xl bg-leaf-fresh text-surface flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5 anim-hop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div class="w-full">
+                  <h3 class="font-display font-bold text-primary">Call or WhatsApp</h3>
+                  <p class="text-sm font-bold text-text-dark">+977 971-8114114 (9718114114)</p>
+                  <div class="flex flex-wrap gap-2 mt-2">
+                    <a href="tel:+9779718114114" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary text-surface text-xs font-bold hover:bg-secondary transition">
+                      <svg class="w-3.5 h-3.5 text-accent-gold anim-hop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                      Call 9718114114
+                    </a>
+                    <a href="https://wa.me/9779718114114" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-leaf-fresh text-surface text-xs font-bold hover:bg-primary transition">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m5.81 14.08c-.24.68-1.41 1.3-1.95 1.38-.52.08-1.18.11-1.91-.12-.45-.14-1.03-.34-1.77-.66-3.1-1.34-5.12-4.46-5.28-4.67-.15-.21-1.26-1.68-1.26-3.2 0-1.52.8-2.27 1.08-2.58.28-.31.62-.39.83-.39h.6c.19 0 .45-.07.7.53.26.62.88 2.14.96 2.3.08.15.13.34.03.55-.1.2-.15.34-.31.52-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.53.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.21-.31.41-.26.69-.15.28.1 1.8.85 2.11 1.01.31.15.52.23.6.36.07.13.07.75-.17 1.43Z"/></svg>
+                      WhatsApp Chat
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Operating Hours Table -->
+            <div class="organic-card p-6">
+              <h3 class="font-display text-lg font-bold text-primary mb-3">Operating Hours</h3>
+              <table class="w-full text-sm">
+                <tbody class="divide-y divide-sage-soft/60">
+                  <tr>
+                    <td class="py-2.5 font-bold">Monday – Thursday</td>
+                    <td class="py-2.5 text-right font-extrabold text-primary">9:00 AM – 6:00 PM</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 font-bold">Friday</td>
+                    <td class="py-2.5 text-right font-extrabold text-accent-rust">9:00 AM – 9:00 PM</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 font-bold">Saturday – Sunday</td>
+                    <td class="py-2.5 text-right font-extrabold text-primary">10:00 AM – 6:00 PM</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Animated Social Links -->
+            <div class="grid grid-cols-2 gap-4">
+              <a href="https://www.instagram.com/grounds_hub_/" target="_blank" rel="noopener noreferrer" class="organic-card p-4 flex items-center gap-3 hover:border-accent-rust">
+                <div class="w-10 h-10 rounded-xl bg-accent-rust/15 text-accent-rust flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5 anim-shutter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+                </div>
+                <div class="min-w-0">
+                  <p class="text-xs font-bold text-secondary">Instagram</p>
+                  <p class="text-sm font-extrabold text-primary truncate">@grounds_hub_</p>
+                </div>
+              </a>
+
+              <a href="https://www.facebook.com/profile.php?id=61567427603948" target="_blank" rel="noopener noreferrer" class="organic-card p-4 flex items-center gap-3 hover:border-leaf-fresh">
+                <div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5 anim-heartbeat-soft" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </div>
+                <div class="min-w-0">
+                  <p class="text-xs font-bold text-secondary">Facebook</p>
+                  <p class="text-sm font-extrabold text-primary truncate">Grounds HUB</p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Embedded Interactive Google Map -->
+          <div class="lg:col-span-7 organic-card overflow-hidden flex flex-col">
+            <div class="p-4 bg-sage-soft/30 border-b border-sage-soft/60 flex items-center justify-between">
+              <span class="font-display font-bold text-primary text-sm">Bhai Bahal, Pimbahal Rd, Lalitpur 44700</span>
+              <a href="https://maps.app.goo.gl/rfFNBMV7hsSTsfUk6" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-accent-rust hover:underline">Get Directions ↗</a>
+            </div>
+            <iframe
+              title="Grounds Hub Location Map - Bhai Bahal, Pimbahal Rd, Lalitpur 44700"
+              class="w-full flex-1 min-h-[380px] lg:min-h-[460px] border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Bhai%20Bahal%20Pimbahal%20Rd%20Lalitpur%2044700%20Nepal&t=&z=17&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       LIGHTBOX MODAL FOR GALLERY
+       ====================================================================== -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-primary/95 backdrop-blur-md flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+    <button id="lbCloseBtn" type="button" aria-label="Close Lightbox" class="absolute top-4 right-4 w-11 h-11 rounded-full bg-surface text-primary flex items-center justify-center shadow-lg hover:bg-accent-gold transition">
+      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+
+    <button id="lbPrevBtn" type="button" aria-label="Previous Photo" class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-surface/90 text-primary flex items-center justify-center shadow-lg hover:bg-accent-gold transition">
+      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+
+    <div class="max-w-4xl w-full flex flex-col items-center gap-3">
+      <img id="lbImage" src="" alt="" class="max-h-[78vh] w-auto rounded-2xl shadow-2xl border-2 border-surface object-contain" />
+      <div class="text-center">
+        <p id="lbCaption" class="font-display text-lg font-bold text-surface"></p>
+        <p id="lbCategory" class="text-xs font-bold uppercase tracking-wider text-accent-gold mt-0.5"></p>
+      </div>
+    </div>
+
+    <button id="lbNextBtn" type="button" aria-label="Next Photo" class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-surface/90 text-primary flex items-center justify-center shadow-lg hover:bg-accent-gold transition">
+      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <!-- ======================================================================
+       FOOTER (Deep Forest Olive Bar)
+       ====================================================================== -->
+  <footer class="bg-primary text-bg-cream mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid md:grid-cols-4 gap-8 pb-8 border-b border-secondary/60">
+        <div class="md:col-span-2 space-y-3">
+          <div class="flex items-center gap-3">
+            <img src="Images/logo.webp" alt="Grounds Hub" class="w-12 h-12 rounded-xl bg-surface p-1 object-contain" />
+            <div>
+              <h2 class="font-display text-xl font-bold text-surface">Grounds HUB</h2>
+              <p class="text-xs text-accent-gold font-bold">Play. Explore. Grow</p>
+            </div>
+          </div>
+          <p class="text-sm text-bg-cream/85 max-w-md">
+            “Come to the Grounds to connect with nature and yourself.” Outdoor kids play zone &amp; parent-friendly dedicated coworking space in Bhai Bahal, Pimbahal Rd, Lalitpur 44700 — alongside The Alma Cafe.
+          </p>
+        </div>
+
+        <div class="space-y-2 text-sm">
+          <h3 class="font-display font-bold text-accent-gold">Quick Tabs</h3>
+          <ul class="space-y-1.5 text-bg-cream/85">
+            <li><button type="button" data-tab-target="home" class="hover:text-accent-gold">Home</button></li>
+            <li><button type="button" data-tab-target="kids-play" class="hover:text-accent-gold">Kids Play Packages (Rs. 199+)</button></li>
+            <li><button type="button" data-tab-target="workspace" class="hover:text-accent-gold">Dedicated Workspace</button></li>
+            <li><button type="button" data-tab-target="gallery" class="hover:text-accent-gold">Photo Gallery</button></li>
+            <li><button type="button" data-tab-target="book-now" class="hover:text-accent-gold">Book Now</button></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2.5 text-sm">
+          <h3 class="font-display font-bold text-accent-gold">Connect</h3>
+          <a href="tel:+9779718114114" class="flex items-center gap-2 text-bg-cream/90 hover:text-accent-gold transition">
+            <span class="w-7 h-7 rounded-lg bg-secondary/70 flex items-center justify-center text-accent-gold shrink-0">
+              <svg class="w-3.5 h-3.5 anim-hop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <span class="font-bold">9718114114</span>
+          </a>
+          <a href="https://wa.me/9779718114114" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-bg-cream/90 hover:text-accent-gold transition">
+            <span class="w-7 h-7 rounded-lg bg-leaf-fresh flex items-center justify-center text-surface shrink-0">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m5.81 14.08c-.24.68-1.41 1.3-1.95 1.38-.52.08-1.18.11-1.91-.12-.45-.14-1.03-.34-1.77-.66-3.1-1.34-5.12-4.46-5.28-4.67-.15-.21-1.26-1.68-1.26-3.2 0-1.52.8-2.27 1.08-2.58.28-.31.62-.39.83-.39h.6c.19 0 .45-.07.7.53.26.62.88 2.14.96 2.3.08.15.13.34.03.55-.1.2-.15.34-.31.52-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.53.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.21-.31.41-.26.69-.15.28.1 1.8.85 2.11 1.01.31.15.52.23.6.36.07.13.07.75-.17 1.43Z"/></svg>
+            </span>
+            <span class="font-bold">WhatsApp Chat</span>
+          </a>
+          <a href="https://www.instagram.com/grounds_hub_/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-bg-cream/90 hover:text-accent-gold transition">
+            <span class="w-7 h-7 rounded-lg bg-accent-rust flex items-center justify-center text-surface shrink-0">
+              <svg class="w-3.5 h-3.5 anim-shutter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </span>
+            <span class="font-bold">@grounds_hub_</span>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61567427603948" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-bg-cream/90 hover:text-accent-gold transition">
+            <span class="w-7 h-7 rounded-lg bg-secondary flex items-center justify-center text-surface shrink-0">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            </span>
+            <span class="font-bold">Grounds HUB</span>
+          </a>
+          <a href="https://maps.app.goo.gl/rfFNBMV7hsSTsfUk6" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-bg-cream/90 hover:text-accent-gold transition">
+            <span class="w-7 h-7 rounded-lg bg-secondary/70 flex items-center justify-center text-accent-gold shrink-0">
+              <svg class="w-3.5 h-3.5 anim-pin-bob" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span class="font-bold">Bhai Bahal, Patan</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-bg-cream/75">
+        <p>© 2026 Grounds Hub Pvt. Ltd. • Bhai Bahal, Lalitpur 44700, Nepal</p>
+        <p>Daily Playtime from Rs. 199 • Dedicated Coworking • The Alma Cafe</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       STICKY MOBILE BOTTOM CALL / WHATSAPP / SOCIAL ACTION BAR
+       ====================================================================== -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-surface/95 backdrop-blur-md border-t border-sage-soft px-2.5 py-2 flex items-center gap-1.5 shadow-[0_-6px_20px_rgba(35,66,29,0.12)]">
+    <a href="tel:+9779718114114" class="flex-1 inline-flex items-center justify-center gap-1 py-2.5 rounded-xl bg-primary text-surface text-xs font-extrabold">
+      <svg class="w-4 h-4 text-accent-gold anim-hop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>9718114114</span>
+    </a>
+    <a href="https://wa.me/9779718114114?text=Namaste%20Grounds%20Hub!%20I%20would%20like%20to%20book%20a%20session." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="flex-1 inline-flex items-center justify-center gap-1 py-2.5 rounded-xl bg-leaf-fresh text-surface text-xs font-extrabold">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m5.81 14.08c-.24.68-1.41 1.3-1.95 1.38-.52.08-1.18.11-1.91-.12-.45-.14-1.03-.34-1.77-.66-3.1-1.34-5.12-4.46-5.28-4.67-.15-.21-1.26-1.68-1.26-3.2 0-1.52.8-2.27 1.08-2.58.28-.31.62-.39.83-.39h.6c.19 0 .45-.07.7.53.26.62.88 2.14.96 2.3.08.15.13.34.03.55-.1.2-.15.34-.31.52-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.53.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.21-.31.41-.26.69-.15.28.1 1.8.85 2.11 1.01.31.15.52.23.6.36.07.13.07.75-.17 1.43Z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="https://www.instagram.com/grounds_hub_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-accent-rust/15 text-accent-rust flex items-center justify-center shrink-0">
+      <svg class="w-4 h-4 anim-shutter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+    </a>
+    <a href="https://www.facebook.com/profile.php?id=61567427603948" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+    </a>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
